@@ -1,0 +1,107 @@
+/* 1. ELEMENT SELECTORS (Style whole HTML tags) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f7;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    overflow-y: scroll;
+}
+
+header {
+    background-color: #b83b5e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 4px solid #d4af37;
+}
+
+nav {
+    background-color: #8c2643;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+footer {
+    background-color: #8c2643;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* 2. ID SELECTORS (Start with # for unique sections) */
+#hero {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#hero img {
+    width: 85%;
+    max-width: 900px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #d4af37;
+}
+
+#contact-form {
+    max-width: 450px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #f3c6d3;
+}
+
+/* 3. CLASS SELECTORS (Start with . for reusable boxes & buttons) */
+.container {
+    width: 85%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.card-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #f3c6d3;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b83b5e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
